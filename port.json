@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/mattpocock/skills.git",
-  "commit": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
+  "commit": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
   "manifest": ".claude-plugin/plugin.json",
   "playbooks": {
     "repository": "https://github.com/vladimir-fsh/flows-bob.git",
